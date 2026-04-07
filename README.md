@@ -1,60 +1,60 @@
 #  AI Resume Screening Dashboard
 
-This project focuses on automating the resume screening process using Machine Learning and Natural Language Processing (NLP). It helps recruiters quickly identify the best candidates based on job description relevance and skill matching.
+An AI-powered Resume / Candidate Screening System that helps recruiters automatically analyze resumes and match them with job descriptions using Machine Learning and Natural Language Processing (NLP).
 
 ---
 
 ##  Project Overview
 
-Recruiting the right candidate is time-consuming and manual. This project simplifies the process by:
+Hiring the right candidate is time-consuming when done manually.  
+This project automates the process by:
 
-- Comparing resumes with job descriptions  
-- Ranking candidates automatically  
-- Providing quick insights for hiring decisions  
-
-The system uses NLP techniques to analyze and score resumes efficiently.
-
----
-
-##  Objectives
-
-- Analyze job descriptions and resumes  
-- Perform text preprocessing  
-- Calculate similarity using Machine Learning  
-- Rank candidates based on match score  
-- Provide visual insights for recruiters  
+-  Analyzing job descriptions
+-  Processing candidate resumes
+-  Calculating similarity scores
+-  Ranking candidates based on job fit
 
 ---
 
-##  Tools & Technologies Used
+##  Features
 
-- Python  
-- Streamlit  
-- Pandas  
-- Scikit-learn  
-- NLP (TF-IDF, Cosine Similarity)  
-
----
-
-##  Features of the Project
-
-- Job description input system  
-- Required skills input  
-- Multiple resume upload (TXT format)  
-- TF-IDF based similarity scoring  
-- Skill match percentage calculation  
-- Candidate ranking system  
-- Top candidate highlighting  
-- Interactive UI with candidate cards  
+-  Job Description Input
+-  Resume Upload (TXT for demo)
+-  Skill-based Matching
+-  Candidate Ranking Dashboard
+-  Top Candidate Highlight
+-  Candidate Insight Cards
+-  Professional UI using Streamlit
 
 ---
 
+##  Tech Stack
+
+- Python
+- Streamlit
+- Scikit-learn
+- TF-IDF Vectorizer
+- Cosine Similarity
+- Pandas
+
 ---
 
-## 📈 Project Visualizations
-Resume_img.png
+##  How It Works
+
+1. Enter a Job Description  
+2. Add Required Skills  
+3. Upload resumes (or use sample data)  
+4. System calculates similarity using TF-IDF  
+5. Candidates are ranked based on match score  
 
 ---
 
-## 👨‍💻 Author  
-**Neduri Veera Durga Kowsik**
+## 📸 Project Output
+
+### 🔹 Dashboard View
+![Dashboard](Resume_img.png)
+
+---
+
+## Author
+Paluri Uma Naga Srinivas
