@@ -52,7 +52,7 @@ The system uses NLP techniques to analyze and score resumes efficiently.
 ---
 
 ## 📈 Project Visualizations
-(Resume_img.png)
+Resume_img.png
 
 ---
 
