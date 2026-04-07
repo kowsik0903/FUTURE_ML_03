@@ -57,4 +57,4 @@ This project automates the process by:
 ---
 
 ## Author
-Paluri Uma Naga Srinivas
+Neduri Veera Durga Kowsik
